@@ -1,0 +1,8 @@
+{{- /*
+  Skips the theme's zoom animation when a page is opened at a heading, as in the link from the video
+  previews to the privacy policy. Otherwise the browser jumps while the page is still zoomed out, and
+  ends up in the wrong place.
+*/ -}}
+<style>
+  .animate__animated:has(:target) { animation-duration: 0s !important; }
+</style>

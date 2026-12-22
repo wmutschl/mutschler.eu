@@ -1,0 +1,35 @@
+{{- /*
+  Replaces Hugo's built-in "youtube" shortcode, which loads the player as soon as a page opens.
+  This one shows a preview and loads the player from youtube-nocookie.com only after a click.
+  Until then, nothing is requested from YouTube or Google, not even a preview image.
+  Without JavaScript the button stays hidden, and visitors can use the link to YouTube.
+
+  It takes the ID of the video and no other options. "#youtube-1" in the link to the privacy
+  policy is the English section on YouTube. If you change what happens here, change that section
+  as well.
+*/ -}}
+{{- with or (.Get "id") (.Get 0) -}}
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1em; aspect-ratio: 16 / 9; margin-bottom: 1.6em; padding: 1em; border: 1px solid var(--secondary-color); text-align: center;">
+  <button type="button" class="btn btn-default" style="display: none;"><span aria-hidden="true">&#9654;&#65038;&nbsp;</span>Play video</button>
+  <p style="max-width: 52em; margin: 0; font-size: 0.8em;">
+    Playing the video loads content from YouTube (Google). By playing it, you agree that YouTube learns your IP address and that you visited this website, can link this to data it already has, can process it outside the EU and can store data in your browser. Google says it uses such data to provide, improve and develop its services, to measure advertising and to prevent abuse.<br>
+    <a href="{{ "privacy/#youtube-1" | relURL }}">Privacy policy</a> · <a href="https://www.youtube.com/watch?v={{ . }}" target="_blank" rel="noopener">Watch on YouTube</a>
+  </p>
+  <template>
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ . }}?autoplay=1" title="YouTube video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"></iframe>
+  </template>
+</div>
+<script>
+  {
+    const preview = document.currentScript.previousElementSibling;
+    const button = preview.querySelector("button");
+    button.style.display = "";
+    button.addEventListener("click", () => {
+      preview.replaceChildren(preview.querySelector("template").content);
+      preview.querySelector("iframe").focus();
+    });
+  }
+</script>
+{{- else -}}
+  {{- errorf "The %q shortcode needs the ID of a video: %s" .Name .Position -}}
+{{- end -}}

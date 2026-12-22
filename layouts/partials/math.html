@@ -1,0 +1,17 @@
+{{- /*
+  Replaces the theme's math.html, which loads MathJax from cdn.jsdelivr.net on every page.
+  Here it comes from this site (static/mathjax-3.2.2), and only on pages that have
+  "math: true" in their front matter.
+*/ -}}
+<script>
+  MathJax = {
+    tex: {
+      displayMath: [['\[[', '\]]'], ['$$', '$$']],  // block
+      inlineMath: [['\((', '\))']]                  // inline
+    },
+    loader:{
+      load: ['ui/safe']
+    },
+  };
+</script>
+<script id="MathJax-script" async src="{{ "mathjax-3.2.2/tex-chtml.js" | relURL }}"></script>

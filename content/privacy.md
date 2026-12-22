@@ -20,7 +20,7 @@ Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren 
 Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten können Sie dem Abschnitt „Hinweis zur Verantwortlichen Stelle" in dieser Datenschutzerklärung entnehmen.
 
 #### Wie erfassen wir Ihre Daten?
-Wenn Sie diese Website aufrufen, erhält unser Hosting-Anbieter GitHub automatisch technische Daten (z.B. IP-Adresse, Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Enthält eine Seite Inhalte anderer Anbieter, gehen solche Daten auch an diese (siehe Abschnitt 4).
+Wenn Sie diese Website aufrufen, erhält unser Hosting-Anbieter GitHub automatisch technische Daten (z.B. IP-Adresse, Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). YouTube erhält solche Daten erst, wenn Sie ein Video starten oder einem Link zu YouTube folgen (siehe Abschnitt 4).
 
 #### Wofür nutzen wir Ihre Daten?
 Die Daten werden erhoben, um eine fehlerfreie Bereitstellung der Website zu gewährleisten. GitHub speichert IP-Adressen außerdem aus Sicherheitsgründen.
@@ -98,17 +98,15 @@ Die von Ihnen an uns per E-Mail übersandten Daten verbleiben bei uns, bis Sie u
 ## 4. Plugins und Tools
 
 #### YouTube
-Viele Seiten im Bereich „teaching“ enthalten eingebettete YouTube-Videos. Außerdem verlinkt diese Website auf YouTube. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“).
-Wenn Sie eine Seite mit eingebettetem Video öffnen, lädt Ihr Browser den Player sofort von YouTube, auch wenn Sie das Video nicht abspielen. YouTube erfährt dabei Ihre IP-Adresse, dass Sie von unserer Website kommen und welches Video dort eingebettet ist, und kann Cookies setzen. Wenn Sie auf einen YouTube-Link klicken, werden Sie zu YouTube weitergeleitet. Wenn Sie in Ihrem YouTube-Account eingeloggt sind, ermöglichen Sie YouTube, Ihr Surfverhalten direkt Ihrem persönlichen Profil zuzuordnen. Dies können Sie verhindern, indem Sie sich vorher aus Ihrem YouTube-Account ausloggen.
+Viele Seiten im Bereich „teaching“ enthalten YouTube-Videos. Außerdem verlinkt diese Website auf YouTube. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“).
+Wenn Sie eine Seite mit Video öffnen, sehen Sie zunächst nur eine Vorschau, die von unserer Website stammt. Dabei wird nichts von YouTube geladen. Erst wenn Sie auf „Play video“ klicken, lädt Ihr Browser den Player von youtube-nocookie.com, einer Adresse von YouTube, und weitere Inhalte von anderen Google-Servern. YouTube erfährt dann Ihre IP-Adresse, dass Sie von unserer Website kommen und welches Video Sie ansehen. YouTube kann dies mit bereits vorhandenen Daten verknüpfen und Daten in Ihrem Browser speichern.
+Google nutzt solche Daten nach eigenen Angaben, um seine Dienste bereitzustellen, zu verbessern und neue zu entwickeln, um die Wirksamkeit von Werbung zu messen und um Betrug und Missbrauch zu verhindern. Wir binden die Videos im erweiterten Datenschutzmodus ein. Nach Angaben von YouTube wird die Wiedergabe dann nicht verwendet, um YouTube oder Werbung für Sie zu personalisieren.
 Google verarbeitet Daten nach eigenen Angaben auf Servern in aller Welt. Die Google LLC in den USA ist nach dem EU-US-Datenschutzrahmen zertifiziert (siehe „Hinweis zur Datenübermittlung in Drittstaaten“).
-YouTube wird im Interesse einer ansprechenden Darstellung von Lehrmaterialien und wissenschaftlichen Inhalten genutzt. Dies stellt ein berechtigtes Interesse im Sinne von Art. 6 Abs. 1 lit. f DSGVO dar.
+Wie Google Daten von Websites mit YouTube-Videos nutzt, steht unter: https://policies.google.com/technologies/partner-sites?hl=de
 Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von YouTube unter: https://policies.google.com/privacy?hl=de
 
-#### jsDelivr (Darstellung von Formeln)
-Um mathematische Formeln darzustellen, lädt jede Seite dieser Website das Programm MathJax vom Auslieferungsdienst jsDelivr (cdn.jsdelivr.net). Anbieter ist die Volentio JSD Limited, Suite 2a1, Northside House, Mount Pleasant, Barnet, EN4 9EB, Vereinigtes Königreich.
-jsDelivr und die von jsDelivr eingesetzten Dienstleister erhalten dabei Ihre IP-Adresse und technische Angaben Ihres Browsers. jsDelivr setzt nach eigenen Angaben keine Cookies. Eine feste Speicherdauer nennt jsDelivr nicht.
-Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist die lesbare Darstellung von Formeln. Für das Vereinigte Königreich gilt ein Angemessenheitsbeschluss der Europäischen Kommission (Art. 45 DSGVO). Nach eigenen Angaben kann jsDelivr Daten auch in andere Länder übermitteln.
-Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von jsDelivr unter: https://www.jsdelivr.com/terms/privacy-policy
+Wir nutzen YouTube für eine ansprechende Darstellung von Lehrmaterialien und wissenschaftlichen Inhalten. Rechtsgrundlage ist Ihre Einwilligung, die Sie mit dem Klick auf „Play video“ erteilen: nach § 25 Abs. 1 TDDDG für das Speichern und Auslesen von Daten in Ihrem Browser und nach Art. 6 Abs. 1 lit. a DSGVO für die übrige Verarbeitung. Wir speichern diesen Klick nicht: Wenn Sie die Seite neu laden, erscheint wieder nur die Vorschau. Was der Player in Ihrem Browser gespeichert hat, kann dort bleiben, bis Sie es in den Einstellungen Ihres Browsers löschen.
+Wenn Sie auf einen YouTube-Link klicken, werden Sie zu YouTube weitergeleitet. Wenn Sie in Ihrem YouTube-Account eingeloggt sind, ermöglichen Sie YouTube, Ihr Surfverhalten direkt Ihrem persönlichen Profil zuzuordnen. Dies können Sie verhindern, indem Sie sich vorher aus Ihrem YouTube-Account ausloggen.
 
 #### GitHub
 Diese Website wird bei GitHub gehostet (siehe „Hosting“) und verlinkt auf Repositories und Inhalte auf GitHub. Anbieter ist die GitHub, Inc., ein Tochterunternehmen von Microsoft.
@@ -120,7 +118,7 @@ Diese Website enthält Links zu externen Webseiten Dritter, auf deren Inhalte wi
 
 ## 5. Keine Analyse-Tools und keine eigenen Cookies
 ####
-Diese Website setzt selbst keine Cookies und verwendet keine Analyse-Tools (wie Google Analytics), keine Social Media Plugins und keine Werbenetzwerke. Wir protokollieren auch keine Zugriffe; was GitHub als Hosting-Anbieter protokolliert, steht unter „Server-Log-Dateien“. Eingebettete YouTube-Videos können allerdings Cookies setzen.
+Diese Website setzt selbst keine Cookies und verwendet keine Analyse-Tools (wie Google Analytics), keine Social Media Plugins und keine Werbenetzwerke. Wir protokollieren auch keine Zugriffe; was GitHub als Hosting-Anbieter protokolliert, steht unter „Server-Log-Dateien“. Wenn Sie ein YouTube-Video starten, kann allerdings YouTube Daten in Ihrem Browser speichern (siehe „YouTube“).
 
 ---
 
@@ -158,7 +156,7 @@ The following information provides a simple overview of what happens to your per
 Data processing on this website is carried out by the website operator. You can find their contact details in the section "Notice on the Responsible Party" in this privacy policy.
 
 #### How do we collect your data?
-When you visit this website, our hosting provider GitHub automatically receives technical data (e.g., IP address, internet browser, operating system, or time of page access). If a page contains content from other providers, such data also goes to them (see Section 4).
+When you visit this website, our hosting provider GitHub automatically receives technical data (e.g., IP address, internet browser, operating system, or time of page access). YouTube receives such data only when you play a video or follow a link to YouTube (see Section 4).
 
 #### What do we use your data for?
 The data is collected to ensure error-free provision of the website. GitHub also stores IP addresses for security purposes.
@@ -235,17 +233,15 @@ The data you send to us by email will remain with us until you request us to del
 ## 4. Plugins and Tools
 
 #### YouTube
-Many pages in the "teaching" section contain embedded YouTube videos. This website also links to YouTube. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland ("Google").
-When you open a page with an embedded video, your browser loads the player from YouTube right away, even if you do not play the video. YouTube then learns your IP address, that you come from our website and which video is embedded there, and it can set cookies. When you click on a YouTube link, you will be redirected to YouTube. If you are logged into your YouTube account, you enable YouTube to assign your browsing behavior directly to your personal profile. You can prevent this by logging out of your YouTube account beforehand.
+Many pages in the "teaching" section contain YouTube videos. This website also links to YouTube. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland ("Google").
+When you open a page with a video, you first see only a preview that comes from our website. Nothing is loaded from YouTube at this point. Only when you click "Play video" does your browser load the player from youtube-nocookie.com, an address of YouTube, and further content from other Google servers. YouTube then learns your IP address, that you come from our website and which video you are watching. YouTube can link this to data it already has and can store data in your browser.
+Google states that it uses such data to provide and improve its services and develop new ones, to measure the effectiveness of advertising, and to protect against fraud and abuse. We embed the videos in privacy-enhanced mode. According to YouTube, views in this mode are not used to personalize YouTube or advertising for you.
 Google states that it processes data on servers around the world. Google LLC in the USA is certified under the EU-U.S. Data Privacy Framework (see "Note on Data Transfer to Third Countries").
-YouTube is used in the interest of an appealing presentation of teaching materials and scientific content. This represents a legitimate interest within the meaning of Art. 6 para. 1 lit. f GDPR.
+How Google uses data from websites with YouTube videos is described at: https://policies.google.com/technologies/partner-sites?hl=en
 Further information on the handling of user data can be found in YouTube's privacy policy at: https://policies.google.com/privacy?hl=en
 
-#### jsDelivr (Displaying Formulas)
-To display mathematical formulas, every page of this website loads the program MathJax from the delivery service jsDelivr (cdn.jsdelivr.net). The provider is Volentio JSD Limited, Suite 2a1, Northside House, Mount Pleasant, Barnet, EN4 9EB, United Kingdom.
-jsDelivr and the service providers it uses receive your IP address and technical details of your browser. jsDelivr states that it uses no cookies. It does not name a fixed storage period.
-The legal basis is Art. 6 para. 1 lit. f GDPR. Our legitimate interest is the readable display of formulas. The United Kingdom is covered by an adequacy decision of the European Commission (Art. 45 GDPR). jsDelivr states that it may also transfer data to other countries.
-Further information on the handling of user data can be found in jsDelivr's privacy policy at: https://www.jsdelivr.com/terms/privacy-policy
+We use YouTube for an appealing presentation of teaching materials and scientific content. The legal basis is your consent, which you give by clicking "Play video": under § 25 para. 1 TDDDG for storing and reading data in your browser, and under Art. 6 para. 1 lit. a GDPR for all other processing. We do not store this click: if you reload the page, only the preview appears again. What the player has stored in your browser can remain there until you delete it in your browser's settings.
+When you click on a YouTube link, you will be redirected to YouTube. If you are logged into your YouTube account, you enable YouTube to assign your browsing behavior directly to your personal profile. You can prevent this by logging out of your YouTube account beforehand.
 
 #### GitHub
 This website is hosted on GitHub (see "Hosting") and links to repositories and content on GitHub. The provider is GitHub, Inc., a subsidiary of Microsoft.
@@ -257,7 +253,7 @@ This website contains links to external third-party websites over whose content 
 
 ## 5. No Analytics Tools and No Cookies of Our Own
 ####
-This website itself sets no cookies and uses no analytics tools (such as Google Analytics), social media plugins, or advertising networks. We do not log visits either; what GitHub logs as our hosting provider is described under "Server Log Files". However, embedded YouTube videos can set cookies.
+This website itself sets no cookies and uses no analytics tools (such as Google Analytics), social media plugins, or advertising networks. We do not log visits either; what GitHub logs as our hosting provider is described under "Server Log Files". However, if you play a YouTube video, YouTube can store data in your browser (see "YouTube").
 
 ---
 

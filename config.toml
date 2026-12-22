@@ -21,7 +21,8 @@ languageCode = "en-us"
   # To disable animations, please remove or comment animationStyle parameter
   animateStyle = "animate__zoomIn animate__fast"
 
-  math = true
+  # Formulas (MathJax) are off by default. To use them on a page, put "math: true" in its front matter.
+  math = false
 
   [[params.navlinks]]
   name = "</>"

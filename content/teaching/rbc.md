@@ -1,6 +1,7 @@
 ---
 title: Real Business Cycle (RBC) model
 date: "2021-08-18"
+math: true
 ---
 This tutorial covers the theory and derivations of the Real-Business-Cycle (RBC) model with leisure.
 <!--more-->
