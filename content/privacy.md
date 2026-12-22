@@ -40,11 +40,9 @@ Der Betreiber dieser Seiten nimmt den Schutz Ihrer persönlichen Daten sehr erns
 Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
 
 Willi Mutschler  
-Eberhard-Karls-Universität Tübingen  
-Wirtschafts- und Sozialwissenschaftliche Fakultät  
-Department of International Macroeconomics and Finance  
-Mohlstr. 36  
-D-72074 Tübingen  
+Münstermannweg 13  
+48153 Münster  
+Deutschland  
 E-Mail: willi@mutschler.eu  
 Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten (z.B. Namen, E-Mail-Adressen o. Ä.) entscheidet.
 
@@ -64,7 +62,7 @@ WENN DIE DATENVERARBEITUNG AUF GRUNDLAGE VON ART. 6 ABS. 1 LIT. E ODER F DSGVO E
 
 #### Beschwerderecht bei der zuständigen Aufsichtsbehörde
 Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei einer Aufsichtsbehörde, insbesondere in dem Mitgliedstaat ihres gewöhnlichen Aufenthalts, ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes zu. Das Beschwerderecht besteht unbeschadet anderweitiger verwaltungsrechtlicher oder gerichtlicher Rechtsbehelfe.
-Die für uns zuständige Datenschutzaufsichtsbehörde ist [der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg](https://www.baden-wuerttemberg.datenschutz.de).
+Für uns ist die [Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen](https://www.ldi.nrw.de) als Datenschutzaufsichtsbehörde zuständig.
 
 #### Recht auf Datenübertragbarkeit
 Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem gängigen, maschinenlesbaren Format aushändigen zu lassen. Sofern Sie die direkte Übertragung der Daten an einen anderen Verantwortlichen verlangen, erfolgt dies nur, soweit es technisch machbar ist.
@@ -132,11 +130,9 @@ Diese Website setzt selbst keine Cookies und verwendet keine Analyse-Tools (wie 
 Verantwortlich für den Inhalt dieser Webseite:   
 
 Willi Mutschler  
-Eberhard-Karls-Universität Tübingen  
-Wirtschafts- und Sozialwissenschaftliche Fakultät  
-Department of International Macroeconomics and Finance  
-Mohlstr. 36  
-D-72074 Tübingen  
+Münstermannweg 13  
+48153 Münster  
+Deutschland  
 [willi@mutschler.eu](mailto:willi@mutschler.eu)
 
 #### Haftung für Inhalte
@@ -182,11 +178,9 @@ The operator of these pages takes the protection of your personal data very seri
 The responsible party for data processing on this website is:
 
 Willi Mutschler  
-Eberhard-Karls-Universität Tübingen  
-Faculty of Economics and Social Sciences  
-Department of International Macroeconomics and Finance  
-Mohlstr. 36  
-D-72074 Tübingen  
+Münstermannweg 13  
+48153 Münster  
+Germany  
 Email: willi@mutschler.eu  
 The responsible party is the natural or legal person who alone or jointly with others decides on the purposes and means of processing personal data (e.g., names, email addresses, etc.).
 
@@ -206,7 +200,7 @@ IF DATA PROCESSING IS BASED ON ART. 6 PARA. 1 LIT. E OR F GDPR, YOU HAVE THE RIG
 
 #### Right to Lodge a Complaint with the Supervisory Authority
 In the event of violations of the GDPR, data subjects have the right to lodge a complaint with a supervisory authority, in particular in the Member State of their habitual residence, place of work or place of the alleged violation. The right to lodge a complaint exists without prejudice to other administrative or judicial remedies.
-The data protection supervisory authority responsible for us is [The State Commissioner for Data Protection and Freedom of Information Baden-Württemberg](https://www.baden-wuerttemberg.datenschutz.de).
+The [State Commissioner for Data Protection and Freedom of Information North Rhine-Westphalia](https://www.ldi.nrw.de) is the data protection supervisory authority responsible for us.
 
 #### Right to Data Portability
 You have the right to have data that we process automatically on the basis of your consent or in fulfillment of a contract handed over to you or to a third party in a common, machine-readable format. If you request the direct transfer of data to another controller, this will only be done to the extent that it is technically feasible.
@@ -273,11 +267,9 @@ This website itself sets no cookies and uses no analytics tools (such as Google 
 Responsible for the content of this website:
 
 Willi Mutschler  
-Eberhard-Karls-Universität Tübingen  
-Faculty of Economics and Social Sciences  
-Department of International Macroeconomics and Finance  
-Mohlstr. 36  
-D-72074 Tübingen  
+Münstermannweg 13  
+48153 Münster  
+Germany  
 [willi@mutschler.eu](mailto:willi@mutschler.eu)
 
 #### Liability for Content
