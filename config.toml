@@ -1,7 +1,7 @@
 baseurl = "https://mutschler.eu/"
 title = "Willi Mutschler"
 theme = "hugo-theme-console"
-languageCode = "en-us"
+locale = "en-us"
 
 [markup]
   [markup.goldmark]

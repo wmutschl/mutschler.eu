@@ -23,6 +23,8 @@ This custom theme was synchronized with upstream fixes to ensure compatibility w
 1.  **Hugo Deprecations Resolved:** Replaced the deprecated `.Data.Pages` syntax with modern `.Pages` syntax in `list.html`, `gallery/list.html`, and `sitemap.xml`.
 2.  **Markdown Render Hooks:** Added upstream markdown render hooks (`layouts/_default/_markup/`) to support native Hugo rendering for links (opening external links in new tabs), images (making them responsive), and headings.
 
+Since December 2026, `baseof.html` uses `.Site.Language.Locale` instead of the deprecated `.Site.LanguageCode`, so the theme needs Hugo v0.158.0 or newer.
+
 ## Updating the Theme
 
 Because this theme is heavily customized directly within the `themes/hugo-theme-console` directory, you cannot simply `git pull` from the upstream repository without overwriting the personalizations listed above.
