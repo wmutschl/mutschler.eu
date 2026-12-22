@@ -1,0 +1,7 @@
+{{- /*
+  The icon in the browser tab. favicon.svg is the drawing; the other two files are made from it:
+  favicon.ico for browsers without SVG icons, apple-touch-icon.png for the home screen of an iPhone.
+*/ -}}
+<link rel="icon" href="{{ "favicon.ico" | absURL }}" sizes="32x32">
+<link rel="icon" href="{{ "favicon.svg" | absURL }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | absURL }}">
