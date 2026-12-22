@@ -31,4 +31,4 @@ If future updates from upstream are required, they should be reviewed and applie
 
 ## GitHub Actions
 
-The site is deployed via GitHub Actions (`.github/workflows/hugo.yml`), currently utilizing Hugo version `0.146.0`.
+The site is deployed via GitHub Actions (`.github/workflows/hugo.yml`). The Hugo version is set there as `HUGO_VERSION`.
