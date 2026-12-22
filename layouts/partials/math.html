@@ -15,3 +15,9 @@
   };
 </script>
 <script id="MathJax-script" async src="{{ "mathjax-3.2.2/tex-chtml.js" | relURL }}"></script>
+<style>
+  /* In narrow windows, wide formulas scroll on their own, not together with the page. */
+  @media only screen and (max-width: 64em) {
+    mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+  }
+</style>
