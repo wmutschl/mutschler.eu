@@ -91,7 +91,9 @@ Rechtsgrundlage für das Hosting bei GitHub ist Art. 6 Abs. 1 lit. f DSGVO. Unse
 Mit Fragen und Anträgen zu diesen Daten wenden Sie sich am besten direkt an GitHub: per Post an die GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande, per E-Mail an privacy@github.com oder an den Datenschutzbeauftragten von GitHub unter dpo@github.com
 
 #### Kontaktaufnahme per E-Mail
-Wenn Sie uns per E-Mail kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
+Wenn Sie uns per E-Mail kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Außer an unseren E-Mail-Anbieter geben wir diese Daten nicht ohne Ihre Einwilligung weiter.
+Unsere E-Mails werden bei der goneo Internet GmbH, Dresdener Straße 18, 32423 Minden, gehostet. Wenn Sie uns schreiben, wird Ihre Nachricht auf den Servern von goneo gespeichert. Nach eigener Angabe betreibt goneo alle Server ausschließlich in Deutschland. Datenschutzerklärung von goneo: https://www.goneo.de/datenschutz
+
 Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) sofern diese abgefragt wurde.
 Die von Ihnen an uns per E-Mail übersandten Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die Datenspeicherung entfällt (z.B. nach abgeschlossener Bearbeitung Ihres Anliegens). Zwingende gesetzliche Bestimmungen – insbesondere gesetzliche Aufbewahrungsfristen – bleiben unberührt.
 
@@ -126,7 +128,7 @@ Diese Website setzt selbst keine Cookies und verwendet keine Analyse-Tools (wie 
 
 ## Impressum
 
-#### Angaben gemäß § 5 TMG
+#### Angaben gemäß § 5 DDG und § 18 Abs. 1 MStV
 Verantwortlich für den Inhalt dieser Webseite:   
 
 Willi Mutschler  
@@ -138,7 +140,7 @@ D-72074 Tübingen
 [willi@mutschler.eu](mailto:willi@mutschler.eu)
 
 #### Haftung für Inhalte
-Als Betreiber sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+Als Betreiber sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach § 7 Abs. 1 DDG und Art. 8 der Verordnung (EU) 2022/2065 sind wir jedoch nicht allgemein verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
 Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
 
 #### Haftung für Links
@@ -230,7 +232,9 @@ The legal basis for hosting this website on GitHub is Art. 6 para. 1 lit. f GDPR
 If you have questions or requests about this data, it is best to contact GitHub directly: by post at GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Netherlands, by email at privacy@github.com or via its data protection officer at dpo@github.com
 
 #### Contact via Email
-If you contact us by email, your request including all resulting personal data (name, request) will be stored and processed by us for the purpose of processing your request. We do not pass on this data without your consent.
+If you contact us by email, your request including all resulting personal data (name, request) will be stored and processed by us for the purpose of processing your request. We do not pass on this data without your consent, except to our email provider.
+Our email is hosted by goneo Internet GmbH, Dresdener Straße 18, 32423 Minden, Germany. If you write to us, your message is stored on goneo's servers. goneo states that it runs all its servers in Germany. goneo's privacy policy (in German): https://www.goneo.de/datenschutz
+
 The processing of this data is based on Art. 6 para. 1 lit. b GDPR if your request is related to the fulfillment of a contract or is necessary for the implementation of pre-contractual measures. In all other cases, the processing is based on our legitimate interest in the effective processing of requests addressed to us (Art. 6 para. 1 lit. f GDPR) or on your consent (Art. 6 para. 1 lit. a GDPR) if this has been requested.
 The data you send to us by email will remain with us until you request us to delete it, revoke your consent to storage or the purpose for data storage no longer applies (e.g., after your request has been processed). Mandatory legal provisions - in particular legal retention periods - remain unaffected.
 
@@ -265,7 +269,7 @@ This website itself sets no cookies and uses no analytics tools (such as Google 
 
 ## Legal Notice / Impressum (English Version)
 
-#### Information according to § 5 TMG (German Telemedia Act)
+#### Information according to § 5 DDG and § 18 para. 1 MStV
 Responsible for the content of this website:
 
 Willi Mutschler  
@@ -277,7 +281,7 @@ D-72074 Tübingen
 [willi@mutschler.eu](mailto:willi@mutschler.eu)
 
 #### Liability for Content
-As a service provider, we are responsible for our own content on these pages according to § 7 para.1 TMG (German Telemedia Act) and general laws. According to §§ 8 to 10 TMG, however, we are not obliged to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
+As a service provider, we are responsible for our own content on these pages according to general laws. According to § 7 para. 1 DDG and Art. 8 of Regulation (EU) 2022/2065, however, we have no general obligation to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
 Obligations to remove or block the use of information according to general laws remain unaffected. However, liability in this respect is only possible from the time of knowledge of a specific infringement. If we become aware of any such legal infringements, we will remove these contents immediately.
 
 #### Liability for Links
