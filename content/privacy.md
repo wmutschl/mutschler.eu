@@ -20,16 +20,16 @@ Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren 
 Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten können Sie dem Abschnitt „Hinweis zur Verantwortlichen Stelle" in dieser Datenschutzerklärung entnehmen.
 
 #### Wie erfassen wir Ihre Daten?
-Ihre Daten werden ausschließlich dadurch erhoben, dass diese beim Aufruf unserer Website automatisch durch IT-Systeme erfasst werden. Es handelt sich dabei vor allem um technische Daten (z.B. Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Die Erfassung dieser Daten erfolgt automatisch, sobald Sie diese Website betreten.
+Wenn Sie diese Website aufrufen, erhält unser Hosting-Anbieter GitHub automatisch technische Daten (z.B. IP-Adresse, Internetbrowser, Betriebssystem oder Uhrzeit des Seitenaufrufs). Enthält eine Seite Inhalte anderer Anbieter, gehen solche Daten auch an diese (siehe Abschnitt 4).
 
 #### Wofür nutzen wir Ihre Daten?
-Die Daten werden erhoben, um eine fehlerfreie Bereitstellung der Website zu gewährleisten.
+Die Daten werden erhoben, um eine fehlerfreie Bereitstellung der Website zu gewährleisten. GitHub speichert IP-Adressen außerdem aus Sicherheitsgründen.
 
 #### Welche Rechte haben Sie bezüglich Ihrer Daten?
 Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein Recht, die Berichtigung oder Löschung dieser Daten zu verlangen. Wenn Sie eine Einwilligung zur Datenverarbeitung erteilt haben, können Sie diese Einwilligung jederzeit für die Zukunft widerrufen. Außerdem haben Sie das Recht, unter bestimmten Umständen die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.
 
 #### Hosting
-Diese Website wird auf einem Server der Eberhard Karls Universität Tübingen gehostet. Der Server-Standort ist Deutschland.
+Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA („GitHub“). Das US-Unternehmen Fastly liefert die Seiten im Auftrag von GitHub aus. Bei einem Test aus Deutschland im Dezember 2026 antwortete ein Server in Düsseldorf. Mehr dazu unter „Server-Log-Dateien“ und „Hinweis zur Datenübermittlung in Drittstaaten“.
 
 ## 2. Allgemeine Hinweise und Pflichtinformationen
 
@@ -51,8 +51,10 @@ Verantwortliche Stelle ist die natürliche oder juristische Person, die allein o
 #### Speicherdauer
 Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde, verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung entfällt. Wenn Sie ein berechtigtes Löschersuchen geltend machen oder eine Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gelöscht, sofern wir keine anderen rechtlich zulässigen Gründe für die Speicherung Ihrer personenbezogenen Daten haben (z.B. steuer- oder handelsrechtliche Aufbewahrungsfristen); im letztgenannten Fall erfolgt die Löschung nach Fortfall dieser Gründe.
 
-#### Hinweis zur Datenweitergabe in datenschutzrechtlich nicht sichere Drittstaaten
-Diese Website enthält Links zu externen Diensten (z.B. YouTube, GitHub), die möglicherweise Daten in die USA oder andere datenschutzrechtlich nicht sichere Drittstaaten übertragen. Wenn Sie diese externen Links nutzen, beachten Sie bitte, dass für diese Drittstaaten kein dem EU-Standard vergleichbares Datenschutzniveau garantiert werden kann.
+#### Hinweis zur Datenübermittlung in Drittstaaten
+GitHub hat seinen Sitz in den USA und verarbeitet Daten nach eigenen Angaben auch dort. Wenn Sie diese Website aufrufen, werden Ihre Daten daher in die USA übermittelt, auch wenn der ausliefernde Server in Deutschland steht. Für diese Übermittlung gilt ein Angemessenheitsbeschluss der Europäischen Kommission (Art. 45 DSGVO; Durchführungsbeschluss (EU) 2023/1795), denn GitHub ist nach dem EU-US-Datenschutzrahmen zertifiziert: https://www.dataprivacyframework.gov/list
+
+Diese Website enthält außerdem Links zu externen Diensten (z.B. YouTube, GitHub), die möglicherweise Daten in die USA oder andere Drittstaaten übertragen. Gilt für einen Anbieter kein Angemessenheitsbeschluss, kann dort kein dem EU-Standard vergleichbares Datenschutzniveau garantiert werden.
 
 #### Widerruf Ihrer Einwilligung zur Datenverarbeitung
 Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.
@@ -81,10 +83,12 @@ Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen
 ## 3. Datenerfassung auf dieser Website
 
 #### Server-Log-Dateien
-Der Provider der Seiten (Universität Tübingen) erhebt und speichert automatisch Informationen in so genannten Server-Log-Dateien, die Ihr Browser automatisch an uns übermittelt. Dies sind Browsertyp und Browserversion, verwendetes Betriebssystem, referrer URL, Hostname des zugreifenden Rechners, Uhrzeit der Serveranfrage und die IP-Adresse. Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen.
-Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und der Optimierung seiner Website – hierzu müssen die Server-Log-Files erfasst werden.
+Wenn Sie eine Seite aufrufen, erhält GitHub automatisch Ihre IP-Adresse, die Adresse der Seite, den Zeitpunkt und die Angaben, die Ihr Browser bei jeder Anfrage mitsendet, etwa Browsertyp und Browserversion, Betriebssystem, Sprache und meist die Website, über deren Link Sie gekommen sind (Referrer URL).
+GitHub gibt an, die IP-Adresse jedes Besuchers einer GitHub-Pages-Website aus Sicherheitsgründen zu protokollieren und zu speichern. Eine feste Speicherdauer nennt GitHub nicht. Laut seiner Datenschutzerklärung richtet sie sich nach dem Zweck der Erhebung und nach gesetzlichen Pflichten. Mehr dazu unter: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
 
-Die Server-Log-Dateien werden für maximal 7 Tage gespeichert und anschließend gelöscht. Die Speicherung der Daten erfolgt aus Sicherheitsgründen, um z.B. Missbrauchsfälle aufklären zu können.
+Wir selbst führen keine Server-Log-Dateien und haben keinen Zugriff auf die von GitHub. Über Zweck und Dauer der Speicherung entscheidet allein GitHub. GitHub ist daher für diese Daten selbst verantwortlich und nicht unser Auftragsverarbeiter.
+Rechtsgrundlage für das Hosting bei GitHub ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist, diese Website zuverlässig und sicher bereitzustellen, ohne einen eigenen Server zu betreiben.
+Mit Fragen und Anträgen zu diesen Daten wenden Sie sich am besten direkt an GitHub: per Post an die GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande, per E-Mail an privacy@github.com oder an den Datenschutzbeauftragten von GitHub unter dpo@github.com
 
 #### Kontaktaufnahme per E-Mail
 Wenn Sie uns per E-Mail kontaktieren, wird Ihre Anfrage inklusive aller daraus hervorgehenden personenbezogenen Daten (Name, Anfrage) zum Zwecke der Bearbeitung Ihres Anliegens bei uns gespeichert und verarbeitet. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.
@@ -100,16 +104,16 @@ YouTube wird im Interesse einer ansprechenden Darstellung von Lehrmaterialien un
 Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von YouTube unter: https://policies.google.com/privacy?hl=de
 
 #### GitHub
-Diese Website verlinkt auf Repositories und Inhalte auf GitHub. Anbieter ist GitHub Inc, ein Tochterunternehmen von Microsoft.
+Diese Website wird bei GitHub gehostet (siehe „Hosting“) und verlinkt auf Repositories und Inhalte auf GitHub. Anbieter ist die GitHub, Inc., ein Tochterunternehmen von Microsoft.
 Wenn Sie auf einen GitHub-Link klicken, werden Sie zu GitHub weitergeleitet. Dabei können von GitHub Daten über Ihr Nutzungsverhalten erfasst werden.
-Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von GitHub unter: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von GitHub unter: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
 #### Externe Links
 Diese Website enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Wenn Sie auf diese externen Links klicken, verlassen Sie unsere Website und unterliegen den Datenschutzbestimmungen der jeweiligen Drittanbieter.
 
-## 5. Keine Verwendung von Analyse-Tools und Cookies
+## 5. Keine Analyse-Tools und keine eigenen Cookies
 ####
-Diese Website verwendet keine Cookies, keine Analyse-Tools (wie Google Analytics), keine Social Media Plugins und keine Werbenetzwerke. Es werden ausschließlich die technisch notwendigen Server-Log-Dateien erfasst, die für den Betrieb der Website erforderlich sind.
+Diese Website setzt selbst keine Cookies und verwendet keine Analyse-Tools (wie Google Analytics), keine Social Media Plugins und keine Werbenetzwerke. Wir protokollieren auch keine Zugriffe; was GitHub als Hosting-Anbieter protokolliert, steht unter „Server-Log-Dateien“. Eingebettete YouTube-Videos können allerdings Cookies setzen.
 
 ---
 
@@ -149,16 +153,16 @@ The following information provides a simple overview of what happens to your per
 Data processing on this website is carried out by the website operator. You can find their contact details in the section "Notice on the Responsible Party" in this privacy policy.
 
 #### How do we collect your data?
-Your data is collected exclusively through automatic collection by IT systems when you access our website. This primarily concerns technical data (e.g., internet browser, operating system, or time of page access). This data is collected automatically as soon as you enter this website.
+When you visit this website, our hosting provider GitHub automatically receives technical data (e.g., IP address, internet browser, operating system, or time of page access). If a page contains content from other providers, such data also goes to them (see Section 4).
 
 #### What do we use your data for?
-The data is collected to ensure error-free provision of the website.
+The data is collected to ensure error-free provision of the website. GitHub also stores IP addresses for security purposes.
 
 #### What rights do you have regarding your data?
 You have the right to receive information about the origin, recipient, and purpose of your stored personal data free of charge at any time. You also have the right to request the correction or deletion of this data. If you have given consent to data processing, you can revoke this consent at any time for the future. You also have the right to request the restriction of the processing of your personal data under certain circumstances. Furthermore, you have the right to lodge a complaint with the competent supervisory authority.
 
 #### Hosting
-This website is hosted on servers of the Eberhard Karls University of Tübingen. The server location is Germany.
+This website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA ("GitHub"). The US company Fastly delivers the pages on GitHub's behalf. In a test from Germany in December 2026, a server in Düsseldorf responded. For details, see "Server Log Files" and "Note on Data Transfer to Third Countries".
 
 ## 2. General Information and Mandatory Information
 
@@ -180,8 +184,10 @@ The responsible party is the natural or legal person who alone or jointly with o
 #### Storage Duration
 Unless a more specific storage period has been specified within this privacy policy, your personal data will remain with us until the purpose for data processing no longer applies. If you assert a legitimate request for deletion or revoke consent to data processing, your data will be deleted unless we have other legally permissible reasons for storing your personal data (e.g., tax or commercial law retention periods); in the latter case, deletion will take place after these reasons cease to apply.
 
-#### Note on Data Transfer to Countries Without Adequate Data Protection
-This website contains links to external services (e.g., YouTube, GitHub) that may transfer data to the USA or other third countries without adequate data protection. When you use these external links, please note that no data protection level comparable to the EU standard can be guaranteed for these third countries.
+#### Note on Data Transfer to Third Countries
+GitHub is based in the USA and states that it also processes data there. When you visit this website, your data is therefore transferred to the USA, even if the server delivering the page is in Germany. This transfer is covered by an adequacy decision of the European Commission (Art. 45 GDPR; Implementing Decision (EU) 2023/1795), because GitHub is certified under the EU-U.S. Data Privacy Framework: https://www.dataprivacyframework.gov/list
+
+This website also contains links to external services (e.g., YouTube, GitHub) that may transfer data to the USA or other third countries. If a provider is not covered by an adequacy decision, no data protection level comparable to the EU standard can be guaranteed there.
 
 #### Revocation of Your Consent to Data Processing
 Many data processing operations are only possible with your express consent. You can revoke consent you have already given at any time. The legality of the data processing carried out until the revocation remains unaffected by the revocation.
@@ -209,10 +215,12 @@ You have the right to request the restriction of the processing of your personal
 ## 3. Data Collection on This Website
 
 #### Server Log Files
-The provider of the pages (University of Tübingen) automatically collects and stores information in so-called server log files, which your browser automatically transmits to us. These are browser type and browser version, operating system used, referrer URL, host name of the accessing computer, time of the server request and the IP address.
-This data is not merged with other data sources.
-The collection of this data is based on Art. 6 para. 1 lit. f GDPR. The website operator has a legitimate interest in the technically error-free presentation and optimization of their website - for this purpose, the server log files must be recorded.
-Server log files are stored for a maximum of 7 days and then deleted. The data is stored for security reasons, e.g., to be able to clarify cases of abuse.
+When you open a page, GitHub automatically receives your IP address, the address of the page, the time, and the details your browser sends with every request, such as browser type and browser version, operating system, language and usually the website whose link you followed (referrer URL).
+GitHub states that it logs and stores the IP address of every visitor to a GitHub Pages site for security purposes. It does not name a fixed storage period. According to its privacy statement, the period depends on the purpose of the collection and on legal obligations. Further information at: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+
+We do not keep any server log files ourselves and have no access to GitHub's. GitHub alone decides on the purpose and duration of the storage. GitHub is therefore a controller in its own right for this data, not our processor.
+The legal basis for hosting this website on GitHub is Art. 6 para. 1 lit. f GDPR. Our legitimate interest is to provide this website reliably and securely without running a server of our own.
+If you have questions or requests about this data, it is best to contact GitHub directly: by post at GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Netherlands, by email at privacy@github.com or via its data protection officer at dpo@github.com
 
 #### Contact via Email
 If you contact us by email, your request including all resulting personal data (name, request) will be stored and processed by us for the purpose of processing your request. We do not pass on this data without your consent.
@@ -228,16 +236,16 @@ YouTube is used in the interest of an appealing presentation of teaching materia
 Further information on the handling of user data can be found in YouTube's privacy policy at: https://policies.google.com/privacy?hl=en
 
 #### GitHub
-This website links to repositories and content on GitHub. The provider is GitHub Inc., a subsidiary of Microsoft.
+This website is hosted on GitHub (see "Hosting") and links to repositories and content on GitHub. The provider is GitHub, Inc., a subsidiary of Microsoft.
 When you click on a GitHub link, you will be redirected to GitHub. GitHub may collect data about your usage behavior.
-Further information on the handling of user data can be found in GitHub's privacy policy at: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+Further information on the handling of user data can be found in GitHub's privacy policy at: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
 #### External Links
 This website contains links to external third-party websites over whose content we have no influence. The respective provider or operator of the pages is always responsible for the content of the linked pages. When you click on these external links, you leave our website and are subject to the privacy policies of the respective third-party providers.
 
-## 5. No Use of Analytics Tools and Cookies
+## 5. No Analytics Tools and No Cookies of Our Own
 ####
-This website does not use cookies, analytics tools (such as Google Analytics), social media plugins, or advertising networks. Only the technically necessary server log files required for the operation of the website are collected.
+This website itself sets no cookies and uses no analytics tools (such as Google Analytics), social media plugins, or advertising networks. We do not log visits either; what GitHub logs as our hosting provider is described under "Server Log Files". However, embedded YouTube videos can set cookies.
 
 ---
 
