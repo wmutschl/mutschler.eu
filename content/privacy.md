@@ -98,10 +98,17 @@ Die von Ihnen an uns per E-Mail übersandten Daten verbleiben bei uns, bis Sie u
 ## 4. Plugins und Tools
 
 #### YouTube
-Diese Website bindet möglicherweise Videos der Website YouTube ein oder verlinkt auf diese. Betreiber der Website ist die Google Ireland Limited („Google").
-Wenn Sie auf einen YouTube-Link klicken, werden Sie zu YouTube weitergeleitet. Dabei wird dem YouTube-Server mitgeteilt, welche unserer Seiten Sie besucht haben. Wenn Sie in Ihrem YouTube-Account eingeloggt sind, ermöglichen Sie YouTube, Ihr Surfverhalten direkt Ihrem persönlichen Profil zuzuordnen. Dies können Sie verhindern, indem Sie sich aus Ihrem YouTube-Account ausloggen.
+Viele Seiten im Bereich „teaching“ enthalten eingebettete YouTube-Videos. Außerdem verlinkt diese Website auf YouTube. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“).
+Wenn Sie eine Seite mit eingebettetem Video öffnen, lädt Ihr Browser den Player sofort von YouTube, auch wenn Sie das Video nicht abspielen. YouTube erfährt dabei Ihre IP-Adresse, dass Sie von unserer Website kommen und welches Video dort eingebettet ist, und kann Cookies setzen. Wenn Sie auf einen YouTube-Link klicken, werden Sie zu YouTube weitergeleitet. Wenn Sie in Ihrem YouTube-Account eingeloggt sind, ermöglichen Sie YouTube, Ihr Surfverhalten direkt Ihrem persönlichen Profil zuzuordnen. Dies können Sie verhindern, indem Sie sich vorher aus Ihrem YouTube-Account ausloggen.
+Google verarbeitet Daten nach eigenen Angaben auf Servern in aller Welt. Die Google LLC in den USA ist nach dem EU-US-Datenschutzrahmen zertifiziert (siehe „Hinweis zur Datenübermittlung in Drittstaaten“).
 YouTube wird im Interesse einer ansprechenden Darstellung von Lehrmaterialien und wissenschaftlichen Inhalten genutzt. Dies stellt ein berechtigtes Interesse im Sinne von Art. 6 Abs. 1 lit. f DSGVO dar.
 Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von YouTube unter: https://policies.google.com/privacy?hl=de
+
+#### jsDelivr (Darstellung von Formeln)
+Um mathematische Formeln darzustellen, lädt jede Seite dieser Website das Programm MathJax vom Auslieferungsdienst jsDelivr (cdn.jsdelivr.net). Anbieter ist die Volentio JSD Limited, Suite 2a1, Northside House, Mount Pleasant, Barnet, EN4 9EB, Vereinigtes Königreich.
+jsDelivr und die von jsDelivr eingesetzten Dienstleister erhalten dabei Ihre IP-Adresse und technische Angaben Ihres Browsers. jsDelivr setzt nach eigenen Angaben keine Cookies. Eine feste Speicherdauer nennt jsDelivr nicht.
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist die lesbare Darstellung von Formeln. Für das Vereinigte Königreich gilt ein Angemessenheitsbeschluss der Europäischen Kommission (Art. 45 DSGVO). Nach eigenen Angaben kann jsDelivr Daten auch in andere Länder übermitteln.
+Weitere Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschutzerklärung von jsDelivr unter: https://www.jsdelivr.com/terms/privacy-policy
 
 #### GitHub
 Diese Website wird bei GitHub gehostet (siehe „Hosting“) und verlinkt auf Repositories und Inhalte auf GitHub. Anbieter ist die GitHub, Inc., ein Tochterunternehmen von Microsoft.
@@ -230,10 +237,17 @@ The data you send to us by email will remain with us until you request us to del
 ## 4. Plugins and Tools
 
 #### YouTube
-This website may embed videos from YouTube or link to them. The operator of the website is Google Ireland Limited ("Google").
-When you click on a YouTube link, you will be redirected to YouTube. This tells the YouTube server which of our pages you have visited. If you are logged into your YouTube account, you enable YouTube to assign your browsing behavior directly to your personal profile. You can prevent this by logging out of your YouTube account.
+Many pages in the "teaching" section contain embedded YouTube videos. This website also links to YouTube. The provider is Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland ("Google").
+When you open a page with an embedded video, your browser loads the player from YouTube right away, even if you do not play the video. YouTube then learns your IP address, that you come from our website and which video is embedded there, and it can set cookies. When you click on a YouTube link, you will be redirected to YouTube. If you are logged into your YouTube account, you enable YouTube to assign your browsing behavior directly to your personal profile. You can prevent this by logging out of your YouTube account beforehand.
+Google states that it processes data on servers around the world. Google LLC in the USA is certified under the EU-U.S. Data Privacy Framework (see "Note on Data Transfer to Third Countries").
 YouTube is used in the interest of an appealing presentation of teaching materials and scientific content. This represents a legitimate interest within the meaning of Art. 6 para. 1 lit. f GDPR.
 Further information on the handling of user data can be found in YouTube's privacy policy at: https://policies.google.com/privacy?hl=en
+
+#### jsDelivr (Displaying Formulas)
+To display mathematical formulas, every page of this website loads the program MathJax from the delivery service jsDelivr (cdn.jsdelivr.net). The provider is Volentio JSD Limited, Suite 2a1, Northside House, Mount Pleasant, Barnet, EN4 9EB, United Kingdom.
+jsDelivr and the service providers it uses receive your IP address and technical details of your browser. jsDelivr states that it uses no cookies. It does not name a fixed storage period.
+The legal basis is Art. 6 para. 1 lit. f GDPR. Our legitimate interest is the readable display of formulas. The United Kingdom is covered by an adequacy decision of the European Commission (Art. 45 GDPR). jsDelivr states that it may also transfer data to other countries.
+Further information on the handling of user data can be found in jsDelivr's privacy policy at: https://www.jsdelivr.com/terms/privacy-policy
 
 #### GitHub
 This website is hosted on GitHub (see "Hosting") and links to repositories and content on GitHub. The provider is GitHub, Inc., a subsidiary of Microsoft.
