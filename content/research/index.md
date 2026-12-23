@@ -1,5 +1,16 @@
 # Working Papers
 
+#### War Accounting
+December 2026, with Gernot J. Müller.
+
+[Working paper](/files/papers/War_Accounting_2026.pdf) |
+[Online Appendix](/files/papers/War_Accounting_2026_Online_Appendix.pdf) |
+[Replication codes](https://github.com/wmutschl/war-accounting)
+
+<details class="abstract"><summary>Abstract</summary><div class="abstract-body">
+Wars are economic disasters and their adverse effects spill over to non-belligerent countries. We perform a "war accounting" exercise in an international business cycle model in which war manifests itself through several wedges. We quantify their role by matching the evidence for the war site documented by Federle et al. (2026) and validate the model against evidence on spillovers. In the war site, declining productivity drives the initial contraction, while lower labor supply, capital destruction, and trade disruptions contribute to its persistence. In non-belligerent countries, by contrast, war's economic costs largely reflect direct trade disruptions extending beyond bilateral trade with the war site.
+</div></details>
+
 #### Clearing Up the Fiscal Multiplier Morass: A comment on posterior sampling
 [Draft available soon]().
 
